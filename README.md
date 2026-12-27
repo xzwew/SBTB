@@ -1,2 +1,7 @@
+
 # SBTB
-A toolbox for xiaomi band 10 and 11
+
+<p align="center">
+	<img src="img/SBTBlogo.png" alt="SBTB" width="180">
+</p>
+
